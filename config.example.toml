@@ -1,0 +1,21 @@
+# Copy this file to config.toml and edit for your machines.
+#
+# Each [[machines]] block describes one host to monitor.
+#   host  (required) — hostname or IP to ping
+#   alias (optional) — display name; defaults to the host
+#   alert (optional) — fire a desktop notification on Up<->Down transitions
+#                       defaults to false
+
+[[machines]]
+host = "192.168.1.1"
+alias = "Router"
+alert = true
+
+[[machines]]
+host = "github.com"
+alias = "GitHub"
+alert = false
+
+[[machines]]
+host = "1.1.1.1"
+alias = "Cloudflare DNS"
