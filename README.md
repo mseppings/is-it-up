@@ -11,7 +11,7 @@ Is It Up is a desktop app that displays a simple UI with a list of machines and 
 
 ## Stack
 
-Python 3.11+ with `customtkinter` for the UI, `ping3` for ICMP, and `plyer` for desktop notifications. See [DESIGN.md](DESIGN.md) for architecture details.
+Python 3.11+ with `PyQt6` for the UI, `ping3` for ICMP, and `plyer` for desktop notifications. See [DESIGN.md](DESIGN.md) for architecture details.
 
 ## Getting Started
 
